@@ -1041,5 +1041,33 @@
     "first_seen": "2026-11-28T07:17:06.798189+00:00",
     "last_seen": "2026-11-28T07:17:06.798189+00:00",
     "breakout_alerted": false
+  },
+  "gh_1473500322": {
+    "title": "gary23w/f-ck_data_brokers",
+    "stars": 1240,
+    "first_seen": "2026-11-28T19:49:04.500955+00:00",
+    "last_seen": "2026-11-28T19:49:04.500955+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1473662941": {
+    "title": "Agenord/crypto-ai-trading-bot",
+    "stars": 214,
+    "first_seen": "2026-11-28T19:49:04.500955+00:00",
+    "last_seen": "2026-11-28T19:49:04.500955+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50680168": {
+    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "stars": 255,
+    "first_seen": "2026-11-28T19:49:04.500955+00:00",
+    "last_seen": "2026-11-28T19:49:04.500955+00:00",
+    "breakout_alerted": false
+  },
+  "ph_e4f58565668a": {
+    "title": "Cognition SWE-2.1",
+    "stars": 0,
+    "first_seen": "2026-11-28T19:49:04.500955+00:00",
+    "last_seen": "2026-11-28T19:49:04.500955+00:00",
+    "breakout_alerted": false
   }
 }
