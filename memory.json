@@ -1286,5 +1286,33 @@
     "first_seen": "2026-12-04T07:40:31.568550+00:00",
     "last_seen": "2026-12-04T07:40:31.568550+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482049523": {
+    "title": "sarvarbekabdupattoyev/dictator-win",
+    "stars": 750,
+    "first_seen": "2026-12-04T20:36:00.430291+00:00",
+    "last_seen": "2026-12-04T20:36:00.430291+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1477758234": {
+    "title": "gee-fox/geefox",
+    "stars": 175,
+    "first_seen": "2026-12-04T20:36:00.430291+00:00",
+    "last_seen": "2026-12-04T20:36:00.430291+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50762585": {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "stars": 525,
+    "first_seen": "2026-12-04T20:36:00.430291+00:00",
+    "last_seen": "2026-12-04T20:36:00.430291+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b280bf330c3a": {
+    "title": "Mikama for Stripe",
+    "stars": 0,
+    "first_seen": "2026-12-04T20:36:00.430291+00:00",
+    "last_seen": "2026-12-04T20:36:00.430291+00:00",
+    "breakout_alerted": false
   }
 }
