@@ -1251,5 +1251,40 @@
     "first_seen": "2026-12-03T06:48:03.768937+00:00",
     "last_seen": "2026-12-03T06:48:03.768937+00:00",
     "breakout_alerted": false
+  },
+  "gh_1476749632": {
+    "title": "mocasus/unprompted",
+    "stars": 622,
+    "first_seen": "2026-12-04T07:40:31.568550+00:00",
+    "last_seen": "2026-12-04T07:40:31.568550+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1473827829": {
+    "title": "adjeiprince2121-ux/weekend-onchain-lottery",
+    "stars": 162,
+    "first_seen": "2026-12-04T07:40:31.568550+00:00",
+    "last_seen": "2026-12-04T07:40:31.568550+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50754860": {
+    "title": "I quit big tech to build with AI",
+    "stars": 462,
+    "first_seen": "2026-12-04T07:40:31.568550+00:00",
+    "last_seen": "2026-12-04T07:40:31.568550+00:00",
+    "breakout_alerted": false
+  },
+  "ph_9b9d18ca767e": {
+    "title": "athletedata MCP",
+    "stars": 0,
+    "first_seen": "2026-12-04T07:40:31.568550+00:00",
+    "last_seen": "2026-12-04T07:40:31.568550+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.05524": {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "stars": 21,
+    "first_seen": "2026-12-04T07:40:31.568550+00:00",
+    "last_seen": "2026-12-04T07:40:31.568550+00:00",
+    "breakout_alerted": false
   }
 }
