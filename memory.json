@@ -1377,5 +1377,33 @@
     "first_seen": "2026-12-05T20:12:51.288901+00:00",
     "last_seen": "2026-12-05T20:12:51.288901+00:00",
     "breakout_alerted": false
+  },
+  "gh_1483664307": {
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "stars": 1206,
+    "first_seen": "2026-12-06T06:54:39.900938+00:00",
+    "last_seen": "2026-12-06T06:54:39.900938+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1484351618": {
+    "title": "ObsidianPacker/crypto-grid-bot",
+    "stars": 177,
+    "first_seen": "2026-12-06T06:54:39.900938+00:00",
+    "last_seen": "2026-12-06T06:54:39.900938+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50780836": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "stars": 138,
+    "first_seen": "2026-12-06T06:54:39.900938+00:00",
+    "last_seen": "2026-12-06T06:54:39.900938+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1fdf59dff900": {
+    "title": "Toat",
+    "stars": 0,
+    "first_seen": "2026-12-06T06:54:39.900938+00:00",
+    "last_seen": "2026-12-06T06:54:39.900938+00:00",
+    "breakout_alerted": false
   }
 }
