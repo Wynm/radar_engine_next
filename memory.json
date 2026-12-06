@@ -1405,5 +1405,33 @@
     "first_seen": "2026-12-06T06:54:39.900938+00:00",
     "last_seen": "2026-12-06T06:54:39.900938+00:00",
     "breakout_alerted": false
+  },
+  "gh_1483184272": {
+    "title": "DimitriFourny/vibeOS",
+    "stars": 731,
+    "first_seen": "2026-12-06T20:13:17.299685+00:00",
+    "last_seen": "2026-12-06T20:13:17.299685+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1481288161": {
+    "title": "Andreafisher39/ibm-spss-win",
+    "stars": 139,
+    "first_seen": "2026-12-06T20:13:17.299685+00:00",
+    "last_seen": "2026-12-06T20:13:17.299685+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50783703": {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "stars": 448,
+    "first_seen": "2026-12-06T20:13:17.299685+00:00",
+    "last_seen": "2026-12-06T20:13:17.299685+00:00",
+    "breakout_alerted": false
+  },
+  "ph_303eace8a5ed": {
+    "title": "Mira",
+    "stars": 0,
+    "first_seen": "2026-12-06T20:13:17.299685+00:00",
+    "last_seen": "2026-12-06T20:13:17.299685+00:00",
+    "breakout_alerted": false
   }
 }
