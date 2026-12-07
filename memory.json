@@ -1433,5 +1433,40 @@
     "first_seen": "2026-12-06T20:13:17.299685+00:00",
     "last_seen": "2026-12-06T20:13:17.299685+00:00",
     "breakout_alerted": false
+  },
+  "gh_1485412935": {
+    "title": "HKUDS/Game-Anything",
+    "stars": 1192,
+    "first_seen": "2026-12-07T07:28:28.204295+00:00",
+    "last_seen": "2026-12-07T07:28:28.204295+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1482771671": {
+    "title": "gabrielan37/motivewave-professional",
+    "stars": 177,
+    "first_seen": "2026-12-07T07:28:28.204295+00:00",
+    "last_seen": "2026-12-07T07:28:28.204295+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50790598": {
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "stars": 115,
+    "first_seen": "2026-12-07T07:28:28.204295+00:00",
+    "last_seen": "2026-12-07T07:28:28.204295+00:00",
+    "breakout_alerted": false
+  },
+  "ph_cd7ec0e11ff8": {
+    "title": "Human Required",
+    "stars": 0,
+    "first_seen": "2026-12-07T07:28:28.204295+00:00",
+    "last_seen": "2026-12-07T07:28:28.204295+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.04464": {
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "stars": 30,
+    "first_seen": "2026-12-07T07:28:28.204295+00:00",
+    "last_seen": "2026-12-07T07:28:28.204295+00:00",
+    "breakout_alerted": false
   }
 }
