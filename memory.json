@@ -1468,5 +1468,26 @@
     "first_seen": "2026-12-07T07:28:28.204295+00:00",
     "last_seen": "2026-12-07T07:28:28.204295+00:00",
     "breakout_alerted": false
+  },
+  "gh_1486665636": {
+    "title": "sai2fast/zword",
+    "stars": 1083,
+    "first_seen": "2026-12-08T17:58:14.691547+00:00",
+    "last_seen": "2026-12-08T17:58:14.691547+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50809429": {
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "stars": 106,
+    "first_seen": "2026-12-08T17:58:14.691547+00:00",
+    "last_seen": "2026-12-08T17:58:14.691547+00:00",
+    "breakout_alerted": false
+  },
+  "ph_3dc2ef508975": {
+    "title": "MagicOS by Magic Patterns",
+    "stars": 0,
+    "first_seen": "2026-12-08T17:58:14.691547+00:00",
+    "last_seen": "2026-12-08T17:58:14.691547+00:00",
+    "breakout_alerted": false
   }
 }
