@@ -1489,5 +1489,40 @@
     "first_seen": "2026-12-08T17:58:14.691547+00:00",
     "last_seen": "2026-12-08T17:58:14.691547+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482595583": {
+    "title": "EL4CTEO/rust-blender-mcp",
+    "stars": 1033,
+    "first_seen": "2026-12-09T03:36:25.746197+00:00",
+    "last_seen": "2026-12-09T03:36:25.746197+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1486672586": {
+    "title": "seleniumdbt/hyperliquid-trading-bot",
+    "stars": 94,
+    "first_seen": "2026-12-09T03:36:25.746197+00:00",
+    "last_seen": "2026-12-09T03:36:25.746197+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50813672": {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "stars": 246,
+    "first_seen": "2026-12-09T03:36:25.746197+00:00",
+    "last_seen": "2026-12-09T03:36:25.746197+00:00",
+    "breakout_alerted": false
+  },
+  "ph_06b407e52492": {
+    "title": "Buffy by Freebuff",
+    "stars": 0,
+    "first_seen": "2026-12-09T03:36:25.746197+00:00",
+    "last_seen": "2026-12-09T03:36:25.746197+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.11712": {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "stars": 23,
+    "first_seen": "2026-12-09T03:36:25.746197+00:00",
+    "last_seen": "2026-12-09T03:36:25.746197+00:00",
+    "breakout_alerted": false
   }
 }
