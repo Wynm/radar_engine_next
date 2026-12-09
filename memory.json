@@ -1524,5 +1524,33 @@
     "first_seen": "2026-12-09T03:36:25.746197+00:00",
     "last_seen": "2026-12-09T03:36:25.746197+00:00",
     "breakout_alerted": false
+  },
+  "gh_1485631459": {
+    "title": "QwinkleTee/fastsh",
+    "stars": 1525,
+    "first_seen": "2026-12-09T20:24:50.420092+00:00",
+    "last_seen": "2026-12-09T20:24:50.420092+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1488328168": {
+    "title": "narirysu1971/tallyforge",
+    "stars": 119,
+    "first_seen": "2026-12-09T20:24:50.420092+00:00",
+    "last_seen": "2026-12-09T20:24:50.420092+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50823377": {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "stars": 383,
+    "first_seen": "2026-12-09T20:24:50.420092+00:00",
+    "last_seen": "2026-12-09T20:24:50.420092+00:00",
+    "breakout_alerted": false
+  },
+  "ph_99973e614b3b": {
+    "title": "Lockwave",
+    "stars": 0,
+    "first_seen": "2026-12-09T20:24:50.420092+00:00",
+    "last_seen": "2026-12-09T20:24:50.420092+00:00",
+    "breakout_alerted": false
   }
 }
