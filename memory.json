@@ -1552,5 +1552,26 @@
     "first_seen": "2026-12-09T20:24:50.420092+00:00",
     "last_seen": "2026-12-09T20:24:50.420092+00:00",
     "breakout_alerted": false
+  },
+  "hn_50817238": {
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "stars": 150,
+    "first_seen": "2026-12-10T13:59:13.608384+00:00",
+    "last_seen": "2026-12-10T13:59:13.608384+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b0773aad0657": {
+    "title": "Global Weather Data",
+    "stars": 0,
+    "first_seen": "2026-12-10T13:59:13.608384+00:00",
+    "last_seen": "2026-12-10T13:59:13.608384+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.05870": {
+    "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+    "stars": 20,
+    "first_seen": "2026-12-10T13:59:13.608384+00:00",
+    "last_seen": "2026-12-10T13:59:13.608384+00:00",
+    "breakout_alerted": false
   }
 }
