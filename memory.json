@@ -1573,5 +1573,33 @@
     "first_seen": "2026-12-10T13:59:13.608384+00:00",
     "last_seen": "2026-12-10T13:59:13.608384+00:00",
     "breakout_alerted": false
+  },
+  "gh_1484743156": {
+    "title": "Covex-Code/covex-neuron",
+    "stars": 3015,
+    "first_seen": "2026-12-11T09:04:08.541923+00:00",
+    "last_seen": "2026-12-11T09:04:08.541923+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1490501084": {
+    "title": "51bodila/quant-trading-math",
+    "stars": 3103,
+    "first_seen": "2026-12-11T09:04:08.541923+00:00",
+    "last_seen": "2026-12-11T09:04:08.541923+00:00",
+    "breakout_alerted": false
+  },
+  "ph_d6f4f78593f9": {
+    "title": "Nico",
+    "stars": 0,
+    "first_seen": "2026-12-11T09:04:08.541923+00:00",
+    "last_seen": "2026-12-11T09:04:08.541923+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.16851": {
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "stars": 25,
+    "first_seen": "2026-12-11T09:04:08.541923+00:00",
+    "last_seen": "2026-12-11T09:04:08.541923+00:00",
+    "breakout_alerted": false
   }
 }
