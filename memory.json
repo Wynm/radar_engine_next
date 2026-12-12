@@ -1629,5 +1629,40 @@
     "first_seen": "2026-12-12T05:38:16.421528+00:00",
     "last_seen": "2026-12-12T05:38:16.421528+00:00",
     "breakout_alerted": false
+  },
+  "gh_1486392858": {
+    "title": "liebridunin1973/meshmuse",
+    "stars": 1436,
+    "first_seen": "2026-12-12T21:53:59.587141+00:00",
+    "last_seen": "2026-12-12T21:53:59.587141+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1492927714": {
+    "title": "blsssdsavip/ai-trading-desk",
+    "stars": 88,
+    "first_seen": "2026-12-12T21:53:59.587141+00:00",
+    "last_seen": "2026-12-12T21:53:59.587141+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50863065": {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "stars": 659,
+    "first_seen": "2026-12-12T21:53:59.587141+00:00",
+    "last_seen": "2026-12-12T21:53:59.587141+00:00",
+    "breakout_alerted": false
+  },
+  "ph_265c48e9b2e5": {
+    "title": "Pocket Clear",
+    "stars": 0,
+    "first_seen": "2026-12-12T21:53:59.587141+00:00",
+    "last_seen": "2026-12-12T21:53:59.587141+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2611.38678": {
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "stars": 27,
+    "first_seen": "2026-12-12T21:53:59.587141+00:00",
+    "last_seen": "2026-12-12T21:53:59.587141+00:00",
+    "breakout_alerted": false
   }
 }
