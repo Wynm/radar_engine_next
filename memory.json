@@ -1601,5 +1601,33 @@
     "first_seen": "2026-12-11T09:04:08.541923+00:00",
     "last_seen": "2026-12-11T09:04:08.541923+00:00",
     "breakout_alerted": false
+  },
+  "gh_1491559010": {
+    "title": "51bodila/all-uncensored-ai",
+    "stars": 5213,
+    "first_seen": "2026-12-12T05:38:16.421528+00:00",
+    "last_seen": "2026-12-12T05:38:16.421528+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50855968": {
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "stars": 193,
+    "first_seen": "2026-12-12T05:38:16.421528+00:00",
+    "last_seen": "2026-12-12T05:38:16.421528+00:00",
+    "breakout_alerted": false
+  },
+  "ph_52f0bfbbab0e": {
+    "title": "Tacit Headphones",
+    "stars": 0,
+    "first_seen": "2026-12-12T05:38:16.421528+00:00",
+    "last_seen": "2026-12-12T05:38:16.421528+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.16694": {
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "stars": 23,
+    "first_seen": "2026-12-12T05:38:16.421528+00:00",
+    "last_seen": "2026-12-12T05:38:16.421528+00:00",
+    "breakout_alerted": false
   }
 }
