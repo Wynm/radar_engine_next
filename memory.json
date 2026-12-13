@@ -1664,5 +1664,33 @@
     "first_seen": "2026-12-12T21:53:59.587141+00:00",
     "last_seen": "2026-12-12T21:53:59.587141+00:00",
     "breakout_alerted": false
+  },
+  "gh_1488346047": {
+    "title": "erkamyaman/sleepytoken",
+    "stars": 1137,
+    "first_seen": "2026-12-13T12:51:46.615400+00:00",
+    "last_seen": "2026-12-13T12:51:46.615400+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50842627": {
+    "title": "A Brain Tumor Patient's Journey",
+    "stars": 94,
+    "first_seen": "2026-12-13T12:51:46.615400+00:00",
+    "last_seen": "2026-12-13T12:51:46.615400+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1b6e4ea6cd7b": {
+    "title": "DocsAlot Support Widget",
+    "stars": 0,
+    "first_seen": "2026-12-13T12:51:46.615400+00:00",
+    "last_seen": "2026-12-13T12:51:46.615400+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.17132": {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "stars": 22,
+    "first_seen": "2026-12-13T12:51:46.615400+00:00",
+    "last_seen": "2026-12-13T12:51:46.615400+00:00",
+    "breakout_alerted": false
   }
 }
