@@ -1734,5 +1734,26 @@
     "first_seen": "2026-12-14T07:35:30.971464+00:00",
     "last_seen": "2026-12-14T07:35:30.971464+00:00",
     "breakout_alerted": false
+  },
+  "gh_1491738306": {
+    "title": "Ramesh1Bafna/quant-trading-bot",
+    "stars": 168,
+    "first_seen": "2026-12-15T09:54:02.166897+00:00",
+    "last_seen": "2026-12-15T09:54:02.166897+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50893169": {
+    "title": "Gemini Agent",
+    "stars": 532,
+    "first_seen": "2026-12-15T09:54:02.166897+00:00",
+    "last_seen": "2026-12-15T09:54:02.166897+00:00",
+    "breakout_alerted": false
+  },
+  "ph_2b7c8b8dfcaa": {
+    "title": "AgentJam",
+    "stars": 0,
+    "first_seen": "2026-12-15T09:54:02.166897+00:00",
+    "last_seen": "2026-12-15T09:54:02.166897+00:00",
+    "breakout_alerted": false
   }
 }
