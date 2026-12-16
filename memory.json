@@ -1804,5 +1804,33 @@
     "first_seen": "2026-12-16T16:56:49.623590+00:00",
     "last_seen": "2026-12-16T16:56:49.623590+00:00",
     "breakout_alerted": false
+  },
+  "gh_1493205784": {
+    "title": "51bodila/awesome-chatgpt-trading",
+    "stars": 1151,
+    "first_seen": "2026-12-16T23:54:13.557815+00:00",
+    "last_seen": "2026-12-16T23:54:13.557815+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498369136": {
+    "title": "Get455by/crypto-trading-bots",
+    "stars": 158,
+    "first_seen": "2026-12-16T23:54:13.557815+00:00",
+    "last_seen": "2026-12-16T23:54:13.557815+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50923985": {
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "stars": 221,
+    "first_seen": "2026-12-16T23:54:13.557815+00:00",
+    "last_seen": "2026-12-16T23:54:13.557815+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b91b9c63ad37": {
+    "title": "AIDesigner Desktop",
+    "stars": 0,
+    "first_seen": "2026-12-16T23:54:13.557815+00:00",
+    "last_seen": "2026-12-16T23:54:13.557815+00:00",
+    "breakout_alerted": false
   }
 }
