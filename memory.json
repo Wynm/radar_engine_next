@@ -1783,5 +1783,26 @@
     "first_seen": "2026-12-16T05:47:36.564948+00:00",
     "last_seen": "2026-12-16T05:47:36.564948+00:00",
     "breakout_alerted": false
+  },
+  "gh_1490952445": {
+    "title": "future-agi/omega",
+    "stars": 1290,
+    "first_seen": "2026-12-16T16:56:49.623590+00:00",
+    "last_seen": "2026-12-16T16:56:49.623590+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498377786": {
+    "title": "GleamCashierCutters/whatsapp-group-finder",
+    "stars": 52,
+    "first_seen": "2026-12-16T16:56:49.623590+00:00",
+    "last_seen": "2026-12-16T16:56:49.623590+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b448ff9699c5": {
+    "title": "SparrowCRM",
+    "stars": 0,
+    "first_seen": "2026-12-16T16:56:49.623590+00:00",
+    "last_seen": "2026-12-16T16:56:49.623590+00:00",
+    "breakout_alerted": false
   }
 }
