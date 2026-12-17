@@ -1832,5 +1832,40 @@
     "first_seen": "2026-12-16T23:54:13.557815+00:00",
     "last_seen": "2026-12-16T23:54:13.557815+00:00",
     "breakout_alerted": false
+  },
+  "gh_1492318696": {
+    "title": "lmdk321321/AI-API-Gateway-Rankings",
+    "stars": 740,
+    "first_seen": "2026-12-17T05:25:11.780536+00:00",
+    "last_seen": "2026-12-17T05:25:11.780536+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1494640802": {
+    "title": "debra-oliveira1167/planetside-terragen",
+    "stars": 170,
+    "first_seen": "2026-12-17T05:25:11.780536+00:00",
+    "last_seen": "2026-12-17T05:25:11.780536+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1499377149": {
+    "title": "xuliang2024/lowb",
+    "stars": 97,
+    "first_seen": "2026-12-17T05:25:11.780536+00:00",
+    "last_seen": "2026-12-17T05:25:11.780536+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50927560": {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "stars": 208,
+    "first_seen": "2026-12-17T05:25:11.780536+00:00",
+    "last_seen": "2026-12-17T05:25:11.780536+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.11568": {
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "stars": 30,
+    "first_seen": "2026-12-17T05:25:11.780536+00:00",
+    "last_seen": "2026-12-17T05:25:11.780536+00:00",
+    "breakout_alerted": false
   }
 }
