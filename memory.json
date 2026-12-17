@@ -1867,5 +1867,26 @@
     "first_seen": "2026-12-17T05:25:11.780536+00:00",
     "last_seen": "2026-12-17T05:25:11.780536+00:00",
     "breakout_alerted": false
+  },
+  "hn_50921804": {
+    "title": "AI undermines decades of research on effective problem solving",
+    "stars": 534,
+    "first_seen": "2026-12-17T12:43:42.060591+00:00",
+    "last_seen": "2026-12-17T12:43:42.060591+00:00",
+    "breakout_alerted": false
+  },
+  "ph_6cf72af57bca": {
+    "title": "OneStats",
+    "stars": 0,
+    "first_seen": "2026-12-17T12:43:42.060591+00:00",
+    "last_seen": "2026-12-17T12:43:42.060591+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2611.09218": {
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+    "stars": 25,
+    "first_seen": "2026-12-17T12:43:42.060591+00:00",
+    "last_seen": "2026-12-17T12:43:42.060591+00:00",
+    "breakout_alerted": false
   }
 }
