@@ -1888,5 +1888,40 @@
     "first_seen": "2026-12-17T12:43:42.060591+00:00",
     "last_seen": "2026-12-17T12:43:42.060591+00:00",
     "breakout_alerted": false
+  },
+  "gh_1499319429": {
+    "title": "SirilLM/siri-llm",
+    "stars": 1464,
+    "first_seen": "2026-12-17T21:56:04.752450+00:00",
+    "last_seen": "2026-12-17T21:56:04.752450+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498328987": {
+    "title": "LieutenantSteeple/algo-trade-automation-bot",
+    "stars": 72,
+    "first_seen": "2026-12-17T21:56:04.752450+00:00",
+    "last_seen": "2026-12-17T21:56:04.752450+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50939439": {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "stars": 193,
+    "first_seen": "2026-12-17T21:56:04.752450+00:00",
+    "last_seen": "2026-12-17T21:56:04.752450+00:00",
+    "breakout_alerted": false
+  },
+  "ph_7b483fcc095a": {
+    "title": "LayerPx",
+    "stars": 0,
+    "first_seen": "2026-12-17T21:56:04.752450+00:00",
+    "last_seen": "2026-12-17T21:56:04.752450+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.25636": {
+    "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "stars": 22,
+    "first_seen": "2026-12-17T21:56:04.752450+00:00",
+    "last_seen": "2026-12-17T21:56:04.752450+00:00",
+    "breakout_alerted": false
   }
 }
