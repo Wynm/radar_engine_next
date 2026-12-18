@@ -1979,5 +1979,33 @@
     "first_seen": "2026-12-18T12:21:59.790031+00:00",
     "last_seen": "2026-12-18T12:21:59.790031+00:00",
     "breakout_alerted": false
+  },
+  "gh_1498974460": {
+    "title": "huizhi-ai/AI-IAM",
+    "stars": 751,
+    "first_seen": "2026-12-18T21:47:02.535208+00:00",
+    "last_seen": "2026-12-18T21:47:02.535208+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50955223": {
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "stars": 236,
+    "first_seen": "2026-12-18T21:47:02.535208+00:00",
+    "last_seen": "2026-12-18T21:47:02.535208+00:00",
+    "breakout_alerted": false
+  },
+  "ph_87f8e49c5f0a": {
+    "title": "Yakatale",
+    "stars": 0,
+    "first_seen": "2026-12-18T21:47:02.535208+00:00",
+    "last_seen": "2026-12-18T21:47:02.535208+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.28817": {
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "stars": 69,
+    "first_seen": "2026-12-18T21:47:02.535208+00:00",
+    "last_seen": "2026-12-18T21:47:02.535208+00:00",
+    "breakout_alerted": false
   }
 }
