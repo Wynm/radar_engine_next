@@ -1923,5 +1923,33 @@
     "first_seen": "2026-12-17T21:56:04.752450+00:00",
     "last_seen": "2026-12-17T21:56:04.752450+00:00",
     "breakout_alerted": false
+  },
+  "gh_1496612577": {
+    "title": "nexu-io/opentv",
+    "stars": 1155,
+    "first_seen": "2026-12-18T04:51:17.828401+00:00",
+    "last_seen": "2026-12-18T04:51:17.828401+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50931799": {
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "stars": 144,
+    "first_seen": "2026-12-18T04:51:17.828401+00:00",
+    "last_seen": "2026-12-18T04:51:17.828401+00:00",
+    "breakout_alerted": false
+  },
+  "ph_4643909c8db9": {
+    "title": "Mailspring 2.0",
+    "stars": 0,
+    "first_seen": "2026-12-18T04:51:17.828401+00:00",
+    "last_seen": "2026-12-18T04:51:17.828401+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.27404": {
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "stars": 22,
+    "first_seen": "2026-12-18T04:51:17.828401+00:00",
+    "last_seen": "2026-12-18T04:51:17.828401+00:00",
+    "breakout_alerted": false
   }
 }
