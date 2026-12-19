@@ -2049,5 +2049,33 @@
     "first_seen": "2026-12-19T11:45:30.352914+00:00",
     "last_seen": "2026-12-19T11:45:30.352914+00:00",
     "breakout_alerted": false
+  },
+  "gh_1502548912": {
+    "title": "Bndrwe/bob",
+    "stars": 700,
+    "first_seen": "2026-12-19T16:49:49.360416+00:00",
+    "last_seen": "2026-12-19T16:49:49.360416+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1502314263": {
+    "title": "nekt0/free-trading-apis",
+    "stars": 225,
+    "first_seen": "2026-12-19T16:49:49.360416+00:00",
+    "last_seen": "2026-12-19T16:49:49.360416+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50964854": {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "stars": 166,
+    "first_seen": "2026-12-19T16:49:49.360416+00:00",
+    "last_seen": "2026-12-19T16:49:49.360416+00:00",
+    "breakout_alerted": false
+  },
+  "ph_99871554de45": {
+    "title": "Ginnel",
+    "stars": 0,
+    "first_seen": "2026-12-19T16:49:49.360416+00:00",
+    "last_seen": "2026-12-19T16:49:49.360416+00:00",
+    "breakout_alerted": false
   }
 }
