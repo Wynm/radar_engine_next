@@ -2035,5 +2035,19 @@
     "first_seen": "2026-12-19T04:42:04.149548+00:00",
     "last_seen": "2026-12-19T04:42:04.149548+00:00",
     "breakout_alerted": false
+  },
+  "gh_1495055625": {
+    "title": "crispens/fanqiecli",
+    "stars": 509,
+    "first_seen": "2026-12-19T11:45:30.352914+00:00",
+    "last_seen": "2026-12-19T11:45:30.352914+00:00",
+    "breakout_alerted": false
+  },
+  "ph_cd3f90121be4": {
+    "title": "Perplexity for Engineering",
+    "stars": 0,
+    "first_seen": "2026-12-19T11:45:30.352914+00:00",
+    "last_seen": "2026-12-19T11:45:30.352914+00:00",
+    "breakout_alerted": false
   }
 }
