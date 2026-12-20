@@ -2091,5 +2091,26 @@
     "first_seen": "2026-12-19T21:04:39.368367+00:00",
     "last_seen": "2026-12-19T21:04:39.368367+00:00",
     "breakout_alerted": false
+  },
+  "gh_1496357476": {
+    "title": "rustyardorg/rustyard",
+    "stars": 695,
+    "first_seen": "2026-12-20T04:30:45.554032+00:00",
+    "last_seen": "2026-12-20T04:30:45.554032+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50971112": {
+    "title": "Don't pay Claude API rates",
+    "stars": 564,
+    "first_seen": "2026-12-20T04:30:45.554032+00:00",
+    "last_seen": "2026-12-20T04:30:45.554032+00:00",
+    "breakout_alerted": false
+  },
+  "ph_d54f5e6adba5": {
+    "title": "HeyGen Identity Vault",
+    "stars": 0,
+    "first_seen": "2026-12-20T04:30:45.554032+00:00",
+    "last_seen": "2026-12-20T04:30:45.554032+00:00",
+    "breakout_alerted": false
   }
 }
