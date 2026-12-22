@@ -2210,5 +2210,33 @@
     "first_seen": "2026-12-22T00:17:39.079125+00:00",
     "last_seen": "2026-12-22T00:17:39.079125+00:00",
     "breakout_alerted": false
+  },
+  "gh_1498891528": {
+    "title": "yushu-ing/MacOverseas",
+    "stars": 1357,
+    "first_seen": "2026-12-22T13:46:35.474245+00:00",
+    "last_seen": "2026-12-22T13:46:35.474245+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50987780": {
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "stars": 249,
+    "first_seen": "2026-12-22T13:46:35.474245+00:00",
+    "last_seen": "2026-12-22T13:46:35.474245+00:00",
+    "breakout_alerted": false
+  },
+  "ph_811cc53a8a4a": {
+    "title": "Shell",
+    "stars": 0,
+    "first_seen": "2026-12-22T13:46:35.474245+00:00",
+    "last_seen": "2026-12-22T13:46:35.474245+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.33656": {
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "stars": 21,
+    "first_seen": "2026-12-22T13:46:35.474245+00:00",
+    "last_seen": "2026-12-22T13:46:35.474245+00:00",
+    "breakout_alerted": false
   }
 }
