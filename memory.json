@@ -2259,5 +2259,26 @@
     "first_seen": "2026-12-22T22:53:26.561807+00:00",
     "last_seen": "2026-12-22T22:53:26.561807+00:00",
     "breakout_alerted": false
+  },
+  "gh_1498843022": {
+    "title": "voyager-so/physika",
+    "stars": 629,
+    "first_seen": "2026-12-23T05:37:00.321930+00:00",
+    "last_seen": "2026-12-23T05:37:00.321930+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1b630a4528e9": {
+    "title": "Claude Opus 5.6",
+    "stars": 0,
+    "first_seen": "2026-12-23T05:37:00.321930+00:00",
+    "last_seen": "2026-12-23T05:37:00.321930+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.35593": {
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "stars": 49,
+    "first_seen": "2026-12-23T05:37:00.321930+00:00",
+    "last_seen": "2026-12-23T05:37:00.321930+00:00",
+    "breakout_alerted": false
   }
 }
