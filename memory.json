@@ -2301,5 +2301,19 @@
     "first_seen": "2026-12-23T13:28:21.305502+00:00",
     "last_seen": "2026-12-23T13:28:21.305502+00:00",
     "breakout_alerted": false
+  },
+  "hn_51026332": {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "stars": 281,
+    "first_seen": "2026-12-23T22:44:42.851781+00:00",
+    "last_seen": "2026-12-23T22:44:42.851781+00:00",
+    "breakout_alerted": false
+  },
+  "ph_a64532791983": {
+    "title": "Speechless",
+    "stars": 0,
+    "first_seen": "2026-12-23T22:44:42.851781+00:00",
+    "last_seen": "2026-12-23T22:44:42.851781+00:00",
+    "breakout_alerted": false
   }
 }
