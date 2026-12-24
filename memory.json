@@ -2343,5 +2343,19 @@
     "first_seen": "2026-12-24T05:39:46.887152+00:00",
     "last_seen": "2026-12-24T05:39:46.887152+00:00",
     "breakout_alerted": false
+  },
+  "gh_1504335604": {
+    "title": "thom-heinrich/piratecontextprotocol",
+    "stars": 690,
+    "first_seen": "2026-12-24T13:35:47.998082+00:00",
+    "last_seen": "2026-12-24T13:35:47.998082+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51036170": {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "stars": 271,
+    "first_seen": "2026-12-24T13:35:47.998082+00:00",
+    "last_seen": "2026-12-24T13:35:47.998082+00:00",
+    "breakout_alerted": false
   }
 }
