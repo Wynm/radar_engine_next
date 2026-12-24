@@ -2357,5 +2357,33 @@
     "first_seen": "2026-12-24T13:35:47.998082+00:00",
     "last_seen": "2026-12-24T13:35:47.998082+00:00",
     "breakout_alerted": false
+  },
+  "gh_1510069953": {
+    "title": "yetone/alma",
+    "stars": 730,
+    "first_seen": "2026-12-24T22:38:58.883382+00:00",
+    "last_seen": "2026-12-24T22:38:58.883382+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51042083": {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "stars": 354,
+    "first_seen": "2026-12-24T22:38:58.883382+00:00",
+    "last_seen": "2026-12-24T22:38:58.883382+00:00",
+    "breakout_alerted": false
+  },
+  "ph_4964e1a81354": {
+    "title": "git.gp",
+    "stars": 0,
+    "first_seen": "2026-12-24T22:38:58.883382+00:00",
+    "last_seen": "2026-12-24T22:38:58.883382+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39766": {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "stars": 192,
+    "first_seen": "2026-12-24T22:38:58.883382+00:00",
+    "last_seen": "2026-12-24T22:38:58.883382+00:00",
+    "breakout_alerted": false
   }
 }
