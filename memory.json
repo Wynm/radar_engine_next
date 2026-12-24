@@ -2315,5 +2315,33 @@
     "first_seen": "2026-12-23T22:44:42.851781+00:00",
     "last_seen": "2026-12-23T22:44:42.851781+00:00",
     "breakout_alerted": false
+  },
+  "gh_1501907226": {
+    "title": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "stars": 650,
+    "first_seen": "2026-12-24T05:39:46.887152+00:00",
+    "last_seen": "2026-12-24T05:39:46.887152+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51022963": {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "stars": 315,
+    "first_seen": "2026-12-24T05:39:46.887152+00:00",
+    "last_seen": "2026-12-24T05:39:46.887152+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0a6c3b760e89": {
+    "title": "RunEvr Collaborative Boards",
+    "stars": 0,
+    "first_seen": "2026-12-24T05:39:46.887152+00:00",
+    "last_seen": "2026-12-24T05:39:46.887152+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.37032": {
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "stars": 20,
+    "first_seen": "2026-12-24T05:39:46.887152+00:00",
+    "last_seen": "2026-12-24T05:39:46.887152+00:00",
+    "breakout_alerted": false
   }
 }
