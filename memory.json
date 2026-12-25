@@ -2420,5 +2420,26 @@
     "first_seen": "2026-12-25T05:29:00.626625+00:00",
     "last_seen": "2026-12-25T05:29:00.626625+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507858237": {
+    "title": "erfanzar/inferrax",
+    "stars": 764,
+    "first_seen": "2026-12-25T13:26:36.310879+00:00",
+    "last_seen": "2026-12-25T13:26:36.310879+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51046440": {
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "stars": 934,
+    "first_seen": "2026-12-25T13:26:36.310879+00:00",
+    "last_seen": "2026-12-25T13:26:36.310879+00:00",
+    "breakout_alerted": false
+  },
+  "ph_554ceb1668b3": {
+    "title": "Apps in ElevenCreative",
+    "stars": 0,
+    "first_seen": "2026-12-25T13:26:36.310879+00:00",
+    "last_seen": "2026-12-25T13:26:36.310879+00:00",
+    "breakout_alerted": false
   }
 }
