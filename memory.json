@@ -2385,5 +2385,40 @@
     "first_seen": "2026-12-24T22:38:58.883382+00:00",
     "last_seen": "2026-12-24T22:38:58.883382+00:00",
     "breakout_alerted": false
+  },
+  "gh_1506879373": {
+    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "stars": 1173,
+    "first_seen": "2026-12-25T05:29:00.626625+00:00",
+    "last_seen": "2026-12-25T05:29:00.626625+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1510687439": {
+    "title": "Abomination81/magic-scraper",
+    "stars": 142,
+    "first_seen": "2026-12-25T05:29:00.626625+00:00",
+    "last_seen": "2026-12-25T05:29:00.626625+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51027595": {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "stars": 1282,
+    "first_seen": "2026-12-25T05:29:00.626625+00:00",
+    "last_seen": "2026-12-25T05:29:00.626625+00:00",
+    "breakout_alerted": false
+  },
+  "ph_26ea28dd9d0c": {
+    "title": "PlainReq",
+    "stars": 0,
+    "first_seen": "2026-12-25T05:29:00.626625+00:00",
+    "last_seen": "2026-12-25T05:29:00.626625+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39353": {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "stars": 25,
+    "first_seen": "2026-12-25T05:29:00.626625+00:00",
+    "last_seen": "2026-12-25T05:29:00.626625+00:00",
+    "breakout_alerted": false
   }
 }
