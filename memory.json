@@ -2518,5 +2518,19 @@
     "first_seen": "2026-12-26T12:44:40.028851+00:00",
     "last_seen": "2026-12-26T12:44:40.028851+00:00",
     "breakout_alerted": false
+  },
+  "hn_51062875": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "stars": 566,
+    "first_seen": "2026-12-26T21:36:14.842716+00:00",
+    "last_seen": "2026-12-26T21:36:14.842716+00:00",
+    "breakout_alerted": false
+  },
+  "ph_00f0de028c9a": {
+    "title": "Second Brain for AI 4.2",
+    "stars": 0,
+    "first_seen": "2026-12-26T21:36:14.842716+00:00",
+    "last_seen": "2026-12-26T21:36:14.842716+00:00",
+    "breakout_alerted": false
   }
 }
