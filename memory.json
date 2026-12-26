@@ -2504,5 +2504,19 @@
     "first_seen": "2026-12-26T05:25:31.803825+00:00",
     "last_seen": "2026-12-26T05:25:31.803825+00:00",
     "breakout_alerted": false
+  },
+  "hn_51058031": {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "stars": 88,
+    "first_seen": "2026-12-26T12:44:40.028851+00:00",
+    "last_seen": "2026-12-26T12:44:40.028851+00:00",
+    "breakout_alerted": false
+  },
+  "ph_358c4e03eeb7": {
+    "title": "Google Flow Agent",
+    "stars": 0,
+    "first_seen": "2026-12-26T12:44:40.028851+00:00",
+    "last_seen": "2026-12-26T12:44:40.028851+00:00",
+    "breakout_alerted": false
   }
 }
