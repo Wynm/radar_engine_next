@@ -2553,5 +2553,26 @@
     "first_seen": "2026-12-27T05:12:24.102728+00:00",
     "last_seen": "2026-12-27T05:12:24.102728+00:00",
     "breakout_alerted": false
+  },
+  "gh_1504236714": {
+    "title": "superdesk-one/superdesk",
+    "stars": 844,
+    "first_seen": "2026-12-27T12:56:41.550437+00:00",
+    "last_seen": "2026-12-27T12:56:41.550437+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51072023": {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "stars": 165,
+    "first_seen": "2026-12-27T12:56:41.550437+00:00",
+    "last_seen": "2026-12-27T12:56:41.550437+00:00",
+    "breakout_alerted": false
+  },
+  "ph_745545cca509": {
+    "title": "Tower of HN",
+    "stars": 0,
+    "first_seen": "2026-12-27T12:56:41.550437+00:00",
+    "last_seen": "2026-12-27T12:56:41.550437+00:00",
+    "breakout_alerted": false
   }
 }
