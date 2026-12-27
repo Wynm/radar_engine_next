@@ -2574,5 +2574,19 @@
     "first_seen": "2026-12-27T12:56:41.550437+00:00",
     "last_seen": "2026-12-27T12:56:41.550437+00:00",
     "breakout_alerted": false
+  },
+  "hn_51073598": {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "stars": 304,
+    "first_seen": "2026-12-27T22:00:18.049982+00:00",
+    "last_seen": "2026-12-27T22:00:18.049982+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1f50ead1ff6d": {
+    "title": "T3 Code v0.1.18",
+    "stars": 0,
+    "first_seen": "2026-12-27T22:00:18.049982+00:00",
+    "last_seen": "2026-12-27T22:00:18.049982+00:00",
+    "breakout_alerted": false
   }
 }
