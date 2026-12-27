@@ -2532,5 +2532,26 @@
     "first_seen": "2026-12-26T21:36:14.842716+00:00",
     "last_seen": "2026-12-26T21:36:14.842716+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507501733": {
+    "title": "cscsearching/ai-api-price-calculator",
+    "stars": 454,
+    "first_seen": "2026-12-27T05:12:24.102728+00:00",
+    "last_seen": "2026-12-27T05:12:24.102728+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51057952": {
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "stars": 199,
+    "first_seen": "2026-12-27T05:12:24.102728+00:00",
+    "last_seen": "2026-12-27T05:12:24.102728+00:00",
+    "breakout_alerted": false
+  },
+  "ph_ff6594c81312": {
+    "title": "Figma for ChatGPT",
+    "stars": 0,
+    "first_seen": "2026-12-27T05:12:24.102728+00:00",
+    "last_seen": "2026-12-27T05:12:24.102728+00:00",
+    "breakout_alerted": false
   }
 }
