@@ -2616,5 +2616,26 @@
     "first_seen": "2026-12-28T05:43:06.563284+00:00",
     "last_seen": "2026-12-28T05:43:06.563284+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507014771": {
+    "title": "oy-ai/konyok",
+    "stars": 609,
+    "first_seen": "2026-12-28T16:01:55.160788+00:00",
+    "last_seen": "2026-12-28T16:01:55.160788+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51086663": {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "stars": 222,
+    "first_seen": "2026-12-28T16:01:55.160788+00:00",
+    "last_seen": "2026-12-28T16:01:55.160788+00:00",
+    "breakout_alerted": false
+  },
+  "ph_9a680224b00c": {
+    "title": "Grind",
+    "stars": 0,
+    "first_seen": "2026-12-28T16:01:55.160788+00:00",
+    "last_seen": "2026-12-28T16:01:55.160788+00:00",
+    "breakout_alerted": false
   }
 }
