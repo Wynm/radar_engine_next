@@ -2637,5 +2637,40 @@
     "first_seen": "2026-12-28T16:01:55.160788+00:00",
     "last_seen": "2026-12-28T16:01:55.160788+00:00",
     "breakout_alerted": false
+  },
+  "gh_1508093190": {
+    "title": "sherwinvishesh/bungee",
+    "stars": 694,
+    "first_seen": "2026-12-29T01:39:43.285600+00:00",
+    "last_seen": "2026-12-29T01:39:43.285600+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1512276147": {
+    "title": "KrisWuli006/ecommerce-product-image-skill",
+    "stars": 103,
+    "first_seen": "2026-12-29T01:39:43.285600+00:00",
+    "last_seen": "2026-12-29T01:39:43.285600+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51093501": {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "stars": 597,
+    "first_seen": "2026-12-29T01:39:43.285600+00:00",
+    "last_seen": "2026-12-29T01:39:43.285600+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1bd9cd0e13ad": {
+    "title": "Willow Notetaker for iOS",
+    "stars": 0,
+    "first_seen": "2026-12-29T01:39:43.285600+00:00",
+    "last_seen": "2026-12-29T01:39:43.285600+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.37610": {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "stars": 30,
+    "first_seen": "2026-12-29T01:39:43.285600+00:00",
+    "last_seen": "2026-12-29T01:39:43.285600+00:00",
+    "breakout_alerted": false
   }
 }
