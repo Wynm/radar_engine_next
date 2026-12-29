@@ -2693,5 +2693,19 @@
     "first_seen": "2026-12-29T14:49:13.066404+00:00",
     "last_seen": "2026-12-29T14:49:13.066404+00:00",
     "breakout_alerted": false
+  },
+  "gh_1516770670": {
+    "title": "Inertiapiwrench/bitcoin-price-tracker",
+    "stars": 68,
+    "first_seen": "2026-12-29T23:19:58.976893+00:00",
+    "last_seen": "2026-12-29T23:19:58.976893+00:00",
+    "breakout_alerted": false
+  },
+  "ph_d70fe09b06e0": {
+    "title": "NVIDIA Open Computer Agent (NOCA)",
+    "stars": 0,
+    "first_seen": "2026-12-29T23:19:58.976893+00:00",
+    "last_seen": "2026-12-29T23:19:58.976893+00:00",
+    "breakout_alerted": false
   }
 }
