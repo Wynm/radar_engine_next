@@ -2707,5 +2707,40 @@
     "first_seen": "2026-12-29T23:19:58.976893+00:00",
     "last_seen": "2026-12-29T23:19:58.976893+00:00",
     "breakout_alerted": false
+  },
+  "gh_1509304500": {
+    "title": "hawerjamon/gpt-pojia",
+    "stars": 582,
+    "first_seen": "2026-12-30T05:47:40.436901+00:00",
+    "last_seen": "2026-12-30T05:47:40.436901+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1516778828": {
+    "title": "ParakeetTrip/binance-trading-bot",
+    "stars": 67,
+    "first_seen": "2026-12-30T05:47:40.436901+00:00",
+    "last_seen": "2026-12-30T05:47:40.436901+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51113632": {
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "stars": 65,
+    "first_seen": "2026-12-30T05:47:40.436901+00:00",
+    "last_seen": "2026-12-30T05:47:40.436901+00:00",
+    "breakout_alerted": false
+  },
+  "ph_323a8e7f62c2": {
+    "title": "Ask by AllthingsPM",
+    "stars": 0,
+    "first_seen": "2026-12-30T05:47:40.436901+00:00",
+    "last_seen": "2026-12-30T05:47:40.436901+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.44245": {
+    "title": "When Agents Can Rewrite Model Weights",
+    "stars": 32,
+    "first_seen": "2026-12-30T05:47:40.436901+00:00",
+    "last_seen": "2026-12-30T05:47:40.436901+00:00",
+    "breakout_alerted": false
   }
 }
