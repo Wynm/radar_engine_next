@@ -2819,5 +2819,33 @@
     "first_seen": "2026-12-31T05:49:52.989285+00:00",
     "last_seen": "2026-12-31T05:49:52.989285+00:00",
     "breakout_alerted": false
+  },
+  "gh_1510680442": {
+    "title": "hmason/pretraining-handbook",
+    "stars": 525,
+    "first_seen": "2026-12-31T14:11:46.387814+00:00",
+    "last_seen": "2026-12-31T14:11:46.387814+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1519021770": {
+    "title": "heartypicket/solana-rust-arbitrage-bot",
+    "stars": 149,
+    "first_seen": "2026-12-31T14:11:46.387814+00:00",
+    "last_seen": "2026-12-31T14:11:46.387814+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51130327": {
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "stars": 301,
+    "first_seen": "2026-12-31T14:11:46.387814+00:00",
+    "last_seen": "2026-12-31T14:11:46.387814+00:00",
+    "breakout_alerted": false
+  },
+  "ph_91702cafe550": {
+    "title": "blood-dav",
+    "stars": 0,
+    "first_seen": "2026-12-31T14:11:46.387814+00:00",
+    "last_seen": "2026-12-31T14:11:46.387814+00:00",
+    "breakout_alerted": false
   }
 }
