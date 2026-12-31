@@ -2847,5 +2847,19 @@
     "first_seen": "2026-12-31T14:11:46.387814+00:00",
     "last_seen": "2026-12-31T14:11:46.387814+00:00",
     "breakout_alerted": false
+  },
+  "hn_51133672": {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "stars": 1240,
+    "first_seen": "2026-12-31T23:20:30.270362+00:00",
+    "last_seen": "2026-12-31T23:20:30.270362+00:00",
+    "breakout_alerted": false
+  },
+  "ph_373f39db0f24": {
+    "title": "Murror: Practice Care",
+    "stars": 0,
+    "first_seen": "2026-12-31T23:20:30.270362+00:00",
+    "last_seen": "2026-12-31T23:20:30.270362+00:00",
+    "breakout_alerted": false
   }
 }
