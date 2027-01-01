@@ -2882,5 +2882,33 @@
     "first_seen": "2027-01-01T06:11:53.307767+00:00",
     "last_seen": "2027-01-01T06:11:53.307767+00:00",
     "breakout_alerted": false
+  },
+  "gh_1511747999": {
+    "title": "lusor-ai/phone-cli",
+    "stars": 672,
+    "first_seen": "2027-01-01T19:40:13.491019+00:00",
+    "last_seen": "2027-01-01T19:40:13.491019+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51146184": {
+    "title": "localhost has automatic subdomains",
+    "stars": 686,
+    "first_seen": "2027-01-01T19:40:13.491019+00:00",
+    "last_seen": "2027-01-01T19:40:13.491019+00:00",
+    "breakout_alerted": false
+  },
+  "ph_ea934d3601c9": {
+    "title": "Graphify",
+    "stars": 0,
+    "first_seen": "2027-01-01T19:40:13.491019+00:00",
+    "last_seen": "2027-01-01T19:40:13.491019+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.51119": {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "stars": 20,
+    "first_seen": "2027-01-01T19:40:13.491019+00:00",
+    "last_seen": "2027-01-01T19:40:13.491019+00:00",
+    "breakout_alerted": false
   }
 }
