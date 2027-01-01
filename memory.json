@@ -2861,5 +2861,26 @@
     "first_seen": "2026-12-31T23:20:30.270362+00:00",
     "last_seen": "2026-12-31T23:20:30.270362+00:00",
     "breakout_alerted": false
+  },
+  "gh_1517775349": {
+    "title": "toyxyz/Anime-Character-AI-Guide",
+    "stars": 628,
+    "first_seen": "2027-01-01T06:11:53.307767+00:00",
+    "last_seen": "2027-01-01T06:11:53.307767+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51139415": {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "stars": 169,
+    "first_seen": "2027-01-01T06:11:53.307767+00:00",
+    "last_seen": "2027-01-01T06:11:53.307767+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b58ffa21d365": {
+    "title": "Firecrawl People Search",
+    "stars": 0,
+    "first_seen": "2027-01-01T06:11:53.307767+00:00",
+    "last_seen": "2027-01-01T06:11:53.307767+00:00",
+    "breakout_alerted": false
   }
 }
