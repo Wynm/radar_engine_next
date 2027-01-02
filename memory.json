@@ -2910,5 +2910,33 @@
     "first_seen": "2027-01-01T19:40:13.491019+00:00",
     "last_seen": "2027-01-01T19:40:13.491019+00:00",
     "breakout_alerted": false
+  },
+  "gh_1514255185": {
+    "title": "abedelez/assemblium",
+    "stars": 603,
+    "first_seen": "2027-01-02T05:39:32.603451+00:00",
+    "last_seen": "2027-01-02T05:39:32.603451+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51154827": {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "stars": 138,
+    "first_seen": "2027-01-02T05:39:32.603451+00:00",
+    "last_seen": "2027-01-02T05:39:32.603451+00:00",
+    "breakout_alerted": false
+  },
+  "ph_dcc241af77b5": {
+    "title": "Omi TeamUp",
+    "stars": 0,
+    "first_seen": "2027-01-02T05:39:32.603451+00:00",
+    "last_seen": "2027-01-02T05:39:32.603451+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.49973": {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "stars": 28,
+    "first_seen": "2027-01-02T05:39:32.603451+00:00",
+    "last_seen": "2027-01-02T05:39:32.603451+00:00",
+    "breakout_alerted": false
   }
 }
